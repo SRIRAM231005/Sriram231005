@@ -1,17 +1,14 @@
-I enjoy exploring ideas across software engineering and AI/ML, and turning them into projects that are interesting to solve.
+Currently working on intelligent software applications and brains behind it
 
-A lot of that involves understanding how systems work, experimenting with different approaches, and getting into the details that aren't always visible on the surface.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,ts,react,nodejs,express,fastapi,mongodb,mysql,postgres,redis,docker,pytorch,git" />
+</p>
 
-Outside of programming, I'm interested in space, astronomy, and the science behind the universe.
-
----
-
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/b-sri-ram-561b60288/">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="28" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
-  &nbsp;&nbsp;
   <a href="mailto:sriram.bangam@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="28" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
   </a>
 </p>
